@@ -1,4 +1,4 @@
-```
+```JavaScript
 store = {
     session: {},
     doggyDayCareDetail: {
