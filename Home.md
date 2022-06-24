@@ -5,3 +5,6 @@ Paws is a clone of [yelp](https://www.yelp.com/), the famous application that al
 ## [Feature List](https://github.com/Mineh222/paws/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
 
+## [Database Schema](https://github.com/Mineh222/paws/wiki/Database-Schema)
+Schema of the PostgresQL database
+
