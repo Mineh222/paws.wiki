@@ -8,3 +8,6 @@ List of features needed for the minimum viable product, MVP
 ## [Database Schema](https://github.com/Mineh222/paws/wiki/Database-Schema)
 Schema of the PostgresQL database
 
+## [Store Shape](https://github.com/Mineh222/paws/wiki/Store-Shape)
+Application's state
+
