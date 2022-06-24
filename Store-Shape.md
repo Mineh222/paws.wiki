@@ -1,9 +1,10 @@
+```
 store = {
     session: {},
-    businessDetail: {
-        businessId: {
-                businessData,
-                user: {userData for business owner},
+    doggyDayCareDetail: {
+        doggyDayCareId: {
+                doggyDayCareData,
+                user: {userData for doggyDayCare owner},
                 reviews: {
                     reviewId: {
                             reviewData,
@@ -13,11 +14,12 @@ store = {
                 }
         }
     },
-    allBusinesses: {
-        businessId: {
-            businessData,
-            user: {userData for business owner}
+    allDoggyDayCares: {
+        doggyDayCareId: {
+            doggyDayCareData,
+            user: {userData for doggyDayCare owner}
         },
         optionalOrderedList: []
     }
 }
+```
