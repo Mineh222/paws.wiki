@@ -1,5 +1,5 @@
 # Welcome to the paws wiki!
 
-Paws is a clone of yelp, the famous application that allows users to view businesses and leave reviews about them. Paws is an application that focuses on doggy day care businesses. It allows businesses to showcase their day cares and offer their services, and pet owners to check out doggy day care facilities/services near them, and also leave reviews at places they have visited.
+Paws is a clone of [yelp](https://www.yelp.com/), the famous application that allows users to view businesses and leave reviews about them. Paws is an application that focuses on doggy day care businesses. It allows businesses to showcase their day cares and offer their services, and pet owners to check out doggy day care facilities/services near them, and also leave reviews at places they have visited.
 
 
