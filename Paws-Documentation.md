@@ -11,3 +11,7 @@ Schema of the PostgresQL database
 ## [Store Shape](https://github.com/Mineh222/paws/wiki/Store-Shape)
 Application's state
 
+## [React Components](https://github.com/Mineh222/paws/wiki/React-Components)
+React components list
+
+
