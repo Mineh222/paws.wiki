@@ -16,3 +16,6 @@ React components list
 
 ## [Frontend Routes](https://github.com/Mineh222/paws/wiki/React-Components)
 Frontend routes document
+
+## [API Documentation](https://github.com/Mineh222/paws/wiki/API-Documentation)
+API routes document
