@@ -14,7 +14,7 @@ Application's state
 ## [React Components](https://github.com/Mineh222/paws/wiki/React-Components)
 React components list
 
-## [Frontend Routes](https://github.com/Mineh222/paws/wiki/React-Components)
+## [Frontend Routes](https://github.com/Mineh222/paws/wiki/Frontend-Routes)
 Frontend routes document
 
 ## [API Documentation](https://github.com/Mineh222/paws/wiki/API-Documentation)
